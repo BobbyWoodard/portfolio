@@ -3,7 +3,6 @@ import './App.css'
 import {
   ArrowDown,
   ArrowUpRight,
-  Mail,
   Download,
   Code2,
   Cpu,
